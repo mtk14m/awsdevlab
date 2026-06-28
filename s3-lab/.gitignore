@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Secrets
+.env
+.env.*
+*.csv
+*.pem
+*.key
+
+# Downloaded files from S3 (generated, not source)
+files/
+
+# macOS
+.DS_Store
